@@ -4,6 +4,7 @@
 customers respond to price, simulates the effect of any price, discount or competitor move on **orders, revenue and
 contribution**, and recommends a price within business guardrails. Each recommendation comes with an uncertainty range
 and a sensitivity analysis.
+**Prototype**: https://kb-tejaswini.github.io/Spice-and-Bun-Co-Pricing-Prototype/
 
 ```
 data (CSV) ──► validate ──► features ──► cross-validate 4 models ──► fit production model
